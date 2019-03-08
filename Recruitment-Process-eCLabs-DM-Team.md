@@ -41,6 +41,8 @@ Somos um grupo bem discreto, provavelmente você não nos conhece ainda, por iss
 
  - Teste técnico básico: antes de preencher nosso formulário de inscrição, pedimos que você crie uma conta no github, faça um pull request de pelo menos dois de nossos desafios. Você vai precisar defender sua solução
 
+[O teste começa aqui](https://github.com/ecpsampaio/recruitment/) na raíz deste repositório.
+
  - Entrevista com nossa equipe: buscaremos conhecer sua história, seus valores e sonhos. Você também terá oportunidade de perguntar qualquer coisa sobre nós.
 
  - Teste técnico profundo: realizaremos um teste técnico online onde você deverá resolver alguns desafios técnicos propostos pela nossa equipe.
