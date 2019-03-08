@@ -29,7 +29,7 @@ Somos um grupo bem discreto, provavelmente você não nos conhece ainda, por iss
  - Que não curtam passar algum tempo programando no final de semana por puro prazer;
  - Que não tenham o mínimo de disciplina e organização;
 
- Vagas de Dev
+#  Vagas de Dev
 
  - Missão: Participar do desenvolvimento de produtos na área de dados, trabalhando em projetos majoritariamente PHP ou Java, mas alguns em Nodejs ou Python.
  - Responsabilidades: Desenvolver sistemas, aprender sobre nosso negócio e nossos dados, otimizar sistemas existentes, criar dashboards e relatórios sobre nossos dados, contribuir nos sistemas de coleta de dados.
@@ -37,7 +37,7 @@ Somos um grupo bem discreto, provavelmente você não nos conhece ainda, por iss
  - Adoraríamos: Saber trabalhar duas ou mais linguagens que utilizamos, adorar open source.
 
 
-Como será essa jornada
+### Como será essa jornada
 
  - Teste técnico básico: antes de preencher nosso formulário de inscrição, pedimos que você crie uma conta no github, faça um pull request de pelo menos dois de nossos desafios. Você vai precisar defender sua solução
 
