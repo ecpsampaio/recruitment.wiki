@@ -45,4 +45,4 @@ Somos um grupo bem discreto, provavelmente você não nos conhece ainda, por iss
 
  - Teste técnico profundo: realizaremos um teste técnico online onde você deverá resolver alguns desafios técnicos propostos pela nossa equipe.
 
- - Feedback: nos comprometemos formalmente a fornecer um feedback individual detalhado caso você chegue até aqui e não seja selecionado.
+ - Feedback: nos comprometemos formalmente a fornecer um feedback individual detalhado, indenpendente se você vai trabalhar conosco ou não, queremos sempre contribuir com quem interage com a gente.
